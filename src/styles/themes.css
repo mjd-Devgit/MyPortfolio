@@ -1,0 +1,48 @@
+/* themes.css */
+
+/*white*/
+.theme-white {
+  background-color: #f8fafc;
+  color: #0f172a;
+  border-color: #000000;
+}
+
+.theme-white .terminal-prompt {
+  color: #0284c7; /* Bleu accent */
+}
+
+.theme-white .terminal-cursor {
+  background-color: #0f172a;
+}
+
+
+/*black*/
+.theme-black {
+  background-color: #000000;
+  color: #f3f4f6;
+  border-color: #27272a;
+}
+
+.theme-black .terminal-prompt {
+  color: #a1a1aa; 
+}
+
+.theme-black .terminal-cursor {
+  background-color: #ffffff;
+}
+
+
+/*green*/
+.theme-cyberpunk {
+  background-color: #000000;
+  color: #22c55e; 
+  border-color: #14532d;
+}
+
+.theme-cyberpunk .terminal-prompt {
+  color: #4ade80; 
+}
+
+.theme-cyberpunk .terminal-cursor {
+  background-color: #22c55e;
+}
